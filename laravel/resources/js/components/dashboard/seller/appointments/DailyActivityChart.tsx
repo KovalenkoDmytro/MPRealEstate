@@ -13,6 +13,7 @@ import {
 } from 'chart.js';
 import {Line} from 'react-chartjs-2';
 import {DailyStat} from "@/types/Appointments/sellerAppointmentsStat";
+import theme from "@/theme";
 
 ChartJS.register(
     CategoryScale,
@@ -126,12 +127,11 @@ export default function DailyActivityChart({data}: ChartProps) {
     return (
         <Paper elevation={0}
                sx={{
-                   p: 4,
-                   borderRadius: 4,
-                   border: '1px solid',
-                   borderColor: 'divider',
+                   p: theme.shape.padding,
+                   borderRadius: theme.shape.borderRadius,
+                   border: `1px solid ${theme.palette.border.main}`,
                    height: 400,
-                   backgroundColor: '#F9FAFB'
+                   backgroundColor: theme.palette.background.white,
                }}>
 
             <Box mb={3}>
