@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-LARAVEL_DIR="/var/www/MPRealEstate/laravel"
+LARAVEL_DIR="$HOME/apps/MPRealEstate/laravel"
 
 echo "==> Installing Node dependencies..."
 cd "$LARAVEL_DIR"
